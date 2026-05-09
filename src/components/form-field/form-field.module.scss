@@ -1,0 +1,47 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.input {
+  position: relative;
+  width: 100%;
+  input {
+    padding: 14px 16px;
+    border-radius: 4px;
+    font-family: var(--title-font);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    color: var(--text-color);
+    box-sizing: border-box;
+    border: 0.5px solid rgba(23, 255, 14, 0.6);
+    border-radius: 12px;
+    width: 100%;
+    &:disabled {
+      border: 1px solid var(--text-gray);
+      background: var(--border-color);
+      opacity: 0.5;
+    }
+    &::placeholder {
+      color: var(--text-gray);
+    }
+    &:focus {
+      border: 1px solid var(--primary);
+    }
+  }
+  &.error {
+    input {
+      border: 1px solid rgba($color: #cd0000, $alpha: 0.3);
+      &:focus {
+        border: 1px solid #cd0000;
+      }
+    }
+  }
+  .error {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: #cd0000;
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    width: 100%;
+  }
+}

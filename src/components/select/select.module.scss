@@ -1,0 +1,77 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.select {
+  cursor: pointer;
+  position: relative;
+  &.disabled {
+    pointer-events: none;
+    .select {
+      &__selected {
+        border: 1px solid var(--text-gray);
+        background: var(--border-color);
+        opacity: 0.5;
+        svg {
+          color: var(--text-gray);
+        }
+      }
+    }
+  }
+  &.active {
+    z-index: 3;
+    .select {
+      &__selected {
+        svg {
+          transform: translateY(-50%) rotate(-90deg);
+        }
+      }
+    }
+  }
+
+  &__selected {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--primary-color);
+    padding-right: 30px;
+    background: var(--black);
+    font-family: var(--title-font);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    color: var(--text-color);
+    svg {
+      position: absolute;
+      top: 50%;
+      right: 16px;
+      width: 20px;
+      @include transition;
+      height: 20px;
+      transform: translateY(-50%) rotate(90deg);
+    }
+  }
+  &__options {
+    width: 100%;
+    position: absolute;
+    top: calc(100% + 4px);
+    padding: 16px 0;
+    background: #141913;
+    border-radius: 12px;
+    padding: 12px;
+    &-list {
+      max-height: 240px;
+      overflow-y: auto;
+    }
+  }
+  &__option {
+    padding: 10px;
+    position: relative;
+    @include transition;
+    font-family: var(--title-font);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    color: var(--text-color);
+  }
+}

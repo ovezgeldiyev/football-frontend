@@ -1,0 +1,7 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+
+.layout {
+  user-select: none;
+  height: 100vh;
+  background: var(--bg-color);
+}

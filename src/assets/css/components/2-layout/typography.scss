@@ -1,0 +1,13 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+@use "@/assets/css/components/1-main/variables.scss" as *;
+.auto__container {
+  max-width: 430px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+// 390px
+@include xxxsm-xxsm {
+  .auto__container {
+    padding: 0 10px;
+  }
+}

@@ -1,0 +1,79 @@
+{
+    "fixtures": [
+        {
+            "fixture_id": 1208353,
+            "date": "2025-04-27",
+            "time": "13:00:00",
+            "full_date": "2025-04-27T13:00:00+00:00",
+            "status": {
+                "long": "Not Started",
+                "short": "NS"
+            },
+            "teams": {
+                "home": {
+                    "id": 35,
+                    "name": "Bournemouth",
+                    "logo": "https://media.api-sports.io/football/teams/35.png"
+                },
+                "away": {
+                    "id": 33,
+                    "name": "Manchester United",
+                    "logo": "https://media.api-sports.io/football/teams/33.png"
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "league": {
+                "id": 39,
+                "name": "Premier League",
+                "season": 2024,
+                "round": "Regular Season - 34"
+            },
+            "last_updated": 1745658415754,
+            "timestamp": 1745758800
+        },
+        {
+            "fixture_id": 1208357,
+            "date": "2025-04-27",
+            "time": "15:30:00",
+            "full_date": "2025-04-27T15:30:00+00:00",
+            "status": {
+                "long": "Not Started",
+                "short": "NS"
+            },
+            "teams": {
+                "home": {
+                    "id": 40,
+                    "name": "Liverpool",
+                    "logo": "https://media.api-sports.io/football/teams/40.png"
+                },
+                "away": {
+                    "id": 47,
+                    "name": "Tottenham",
+                    "logo": "https://media.api-sports.io/football/teams/47.png"
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "league": {
+                "id": 39,
+                "name": "Premier League",
+                "season": 2024,
+                "round": "Regular Season - 34"
+            },
+            "last_updated": 1745658415814,
+            "timestamp": 1745767800
+        }
+    ],
+    "dates": {
+        "requested": "2025-04-27",
+        "included": [
+            "2025-04-27",
+            "2025-04-28"
+        ]
+    }
+}

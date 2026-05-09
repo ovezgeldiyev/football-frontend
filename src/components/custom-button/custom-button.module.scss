@@ -1,0 +1,47 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.button {
+  font-family: var(--title-font);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  color: var(--white);
+  text-align: center;
+  display: inline-block;
+  padding: 14px;
+  box-sizing: border-box;
+  cursor: pointer;
+  min-width: 100px;
+  @include transition;
+  &:hover {
+    opacity: 0.8;
+  }
+  &.primary {
+    color: #fff;
+
+    box-sizing: border-box;
+    background: linear-gradient(
+      270deg,
+      #0aa204 0%,
+      #0aa104 0.01%,
+      #18d10e 100%
+    );
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+  }
+  &.delete {
+    background: #e02b31;
+    border-radius: 8px;
+    color: var(--white);
+  }
+  &.cancel {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 8px;
+
+    color: #95a295;
+  }
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}

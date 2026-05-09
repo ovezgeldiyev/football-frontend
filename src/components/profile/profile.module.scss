@@ -1,0 +1,57 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+@use "@/assets/css/components/1-main/variables.scss" as *;
+.profile {
+  display: flex;
+  align-items: center;
+  &__avatar {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-right: 8px;
+    img {
+      @include fullImage;
+    }
+    span {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 13px;
+      height: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      img {
+        object-fit: contain;
+      }
+    }
+  }
+  &__name {
+    display: flex;
+    align-items: center;
+    font-family: var(--title-font);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0.15px;
+    color: var(--white);
+    span {
+      @include ellipsis(1);
+    }
+    button {
+      width: 14px;
+      height: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 6px;
+      background: transparent;
+      svg {
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+}
